@@ -1,0 +1,190 @@
+/* ============================================================
+   CLUTCHY'S PRESSURE WASHING — animations.css
+   GSAP trigger states + CSS transitions
+   ============================================================ */
+
+/* ── GSAP INITIAL STATES ──────────────────────────────────── */
+/* Elements start hidden; GSAP animates them into view */
+
+.anim-fade-up {
+  opacity: 0;
+  transform: translateY(40px);
+}
+.anim-fade-left {
+  opacity: 0;
+  transform: translateX(-60px);
+}
+.anim-fade-right {
+  opacity: 0;
+  transform: translateX(60px);
+}
+.anim-fade-in {
+  opacity: 0;
+}
+.anim-scale-in {
+  opacity: 0;
+  transform: scale(0.92);
+}
+
+/* Stagger children — parent gets .anim-stagger, children animate individually */
+.anim-stagger > * {
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+/* ── REDUCED MOTION ───────────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  .anim-fade-up,
+  .anim-fade-left,
+  .anim-fade-right,
+  .anim-fade-in,
+  .anim-scale-in,
+  .anim-stagger > * {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+
+  .hero__scroll-hint .scroll-line {
+    animation: none !important;
+  }
+
+  .btn { transition: none !important; }
+  .service-card { transition: border-color 0.1s !important; transform: none !important; }
+  .nav { transition: background 0.1s !important; }
+}
+
+/* ── HERO LOAD ANIMATIONS ─────────────────────────────────── */
+/* Fired once on page load (no ScrollTrigger needed) */
+.hero-enter .hero__eyebrow {
+  animation: fadeSlideUp 0.7s var(--ease-out) forwards;
+  animation-delay: 0.1s;
+  opacity: 0;
+}
+.hero-enter .hero__headline {
+  animation: fadeSlideUp 0.8s var(--ease-out) forwards;
+  animation-delay: 0.25s;
+  opacity: 0;
+}
+.hero-enter .hero__tagline {
+  animation: fadeSlideUp 0.8s var(--ease-out) forwards;
+  animation-delay: 0.4s;
+  opacity: 0;
+}
+.hero-enter .hero__sub {
+  animation: fadeSlideUp 0.7s var(--ease-out) forwards;
+  animation-delay: 0.55s;
+  opacity: 0;
+}
+.hero-enter .hero__ctas {
+  animation: fadeSlideUp 0.7s var(--ease-out) forwards;
+  animation-delay: 0.7s;
+  opacity: 0;
+}
+.hero-enter .hero__3d-placeholder {
+  animation: fadeIn 1s var(--ease-out) forwards;
+  animation-delay: 0.9s;
+  opacity: 0;
+}
+
+@keyframes fadeSlideUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+/* ── NAV ACTIVE STATE ─────────────────────────────────────── */
+.nav__hamburger.open span:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+.nav__hamburger.open span:nth-child(2) {
+  opacity: 0;
+  transform: scaleX(0);
+}
+.nav__hamburger.open span:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+/* ── COUNT-UP NUMBERS ─────────────────────────────────────── */
+.count-up {
+  display: inline-block;
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  letter-spacing: 0.04em;
+  color: var(--primary);
+  line-height: 1;
+}
+
+/* ── STAT STRIP ───────────────────────────────────────────── */
+.stat-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px;
+  background: var(--divider);
+  border: 1px solid var(--divider);
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 4rem;
+}
+.stat-strip__item {
+  background: var(--bg-card);
+  padding: 2rem 1.5rem;
+  text-align: center;
+}
+.stat-strip__number { display: block; margin-bottom: 0.4rem; }
+.stat-strip__label {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+/* ── SHIMMER (loading skeleton) ───────────────────────────── */
+.shimmer {
+  background: linear-gradient(
+    90deg,
+    var(--bg-card) 25%,
+    rgba(255,255,255,0.04) 50%,
+    var(--bg-card) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+@keyframes shimmer {
+  0%   { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* ── GLOW PULSE (CTA emphasis) ────────────────────────────── */
+.glow-pulse {
+  animation: glowPulse 3s ease-in-out infinite;
+}
+@keyframes glowPulse {
+  0%, 100% { box-shadow: 0 4px 24px rgba(0,221,255,0.3); }
+  50%      { box-shadow: 0 8px 40px rgba(0,221,255,0.55); }
+}
+
+/* ── WATER SPRAY LINE (decorative) ───────────────────────── */
+.spray-line {
+  position: absolute;
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(0,170,255,0.3), transparent);
+  pointer-events: none;
+}
+
+/* ── SCROLL INDICATOR ─────────────────────────────────────── */
+.scroll-progress {
+  position: fixed;
+  top: 0; left: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--primary), var(--cta));
+  transform-origin: left;
+  transform: scaleX(0);
+  z-index: 200;
+  transition: transform 0.05s linear;
+}

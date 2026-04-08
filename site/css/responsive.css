@@ -1,0 +1,110 @@
+/* ============================================================
+   CLUTCHY'S PRESSURE WASHING — responsive.css
+   Mobile-first breakpoints: 1024px · 768px · 480px
+   ============================================================ */
+
+/* ── TABLET (≤1024px) ─────────────────────────────────────── */
+@media (max-width: 1024px) {
+  :root { --section-py: 5rem; }
+
+  .services-grid { grid-template-columns: repeat(2, 1fr); }
+  .ba-grid { grid-template-columns: repeat(2, 1fr); }
+  .ba-grid .ba-slider:last-child { grid-column: 1 / -1; }
+  .testimonials-grid { grid-template-columns: repeat(2, 1fr); }
+  .testimonials-grid .testimonial-card:last-child { grid-column: 1 / -1; }
+  .footer__grid { grid-template-columns: 2fr 1fr 1fr; }
+  .footer__grid > *:last-child { grid-column: 1 / -1; }
+  .stat-strip { grid-template-columns: repeat(2, 1fr); }
+  .quote-form { grid-template-columns: 1fr 1fr; }
+  .quote-form .btn { grid-column: 1 / -1; justify-content: center; }
+}
+
+/* ── MOBILE (≤768px) ──────────────────────────────────────── */
+@media (max-width: 768px) {
+  :root { --section-py: 4rem; }
+
+  /* Nav */
+  .nav__links { display: none; }
+  .nav__cta { display: none; }
+  .nav__hamburger { display: flex; }
+
+  /* Hero */
+  .hero { padding: 7rem 1.25rem 4rem; }
+  .hero__3d-placeholder { height: 200px; }
+  .hero__sub { font-size: 0.9rem; }
+
+  /* Trust bar */
+  .trust-bar__inner { gap: 1.25rem; }
+  .trust-divider { display: none; }
+
+  /* Grids */
+  .services-grid { grid-template-columns: 1fr 1fr; gap: 1rem; }
+  .why-grid { grid-template-columns: 1fr; gap: 1.5rem; }
+  .ba-grid { grid-template-columns: 1fr; }
+  .ba-grid .ba-slider:last-child { grid-column: auto; }
+  .testimonials-grid { grid-template-columns: 1fr; }
+  .testimonials-grid .testimonial-card:last-child { grid-column: auto; }
+  .areas-grid { gap: 0.5rem; }
+  .stat-strip { grid-template-columns: repeat(2, 1fr); }
+
+  /* Footer */
+  .footer__grid { grid-template-columns: 1fr 1fr; gap: 2rem; }
+  .footer__brand { grid-column: 1 / -1; }
+  .footer__bottom { flex-direction: column; text-align: center; gap: 0.5rem; }
+
+  /* Quote form */
+  .quote-form { grid-template-columns: 1fr; }
+  .quote-form .btn { justify-content: center; }
+  .quote-form--full { grid-template-columns: 1fr; }
+  .quote-form--full .form-field--full { grid-column: auto; }
+
+  /* Mobile sticky CTA */
+  .mobile-cta-bar { display: flex; }
+  body { padding-bottom: 72px; }
+
+  /* Section headers */
+  .section__title { font-size: clamp(2rem, 8vw, 3rem); }
+
+  /* Page hero */
+  .page-hero { padding: 8rem 1.25rem 3.5rem; }
+}
+
+/* ── SMALL MOBILE (≤480px) ────────────────────────────────── */
+@media (max-width: 480px) {
+  :root { --section-py: 3.5rem; }
+
+  .hero__headline { font-size: clamp(3rem, 14vw, 5rem); }
+  .services-grid { grid-template-columns: 1fr; }
+  .service-card { padding: 1.5rem; }
+
+  .trust-item span { display: none; }
+  .trust-item { font-size: 0; }
+  .trust-item svg { font-size: 1rem; }
+
+  .footer__grid { grid-template-columns: 1fr; }
+  .stat-strip { grid-template-columns: 1fr 1fr; }
+
+  .btn-group { flex-direction: column; width: 100%; }
+  .btn-group .btn { justify-content: center; width: 100%; }
+
+  .mobile-cta-bar .btn { font-size: 0.75rem; padding: 0.7rem 0.5rem; }
+}
+
+/* ── LARGE DESKTOP (≥1400px) ──────────────────────────────── */
+@media (min-width: 1400px) {
+  :root {
+    --container: 1300px;
+    --section-py: 7rem;
+  }
+}
+
+/* ── PRINT ────────────────────────────────────────────────── */
+@media print {
+  .nav,
+  .mobile-cta-bar,
+  .hero__scroll-hint,
+  .scroll-progress { display: none !important; }
+
+  body { background: #fff !important; color: #000 !important; }
+  .section { page-break-inside: avoid; }
+}

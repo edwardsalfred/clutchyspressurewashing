@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pressure Washing Services Houston TX | Clutchy's</title>
+  <meta name="description" content="Full-service pressure washing in Houston TX. Residential, commercial, roof soft washing, deck &amp; concrete cleaning. Fully insured, free quotes.">
+  <link rel="canonical" href="https://clutchyspressurewashing.com/services">
+  <meta property="og:title" content="Pressure Washing Services | Clutchy's Houston TX">
+  <meta property="og:description" content="Residential, commercial, roof &amp; soft wash, deck &amp; concrete. Houston's full-service pressure washing pros.">
+  <link rel="icon" type="image/svg+xml" href="assets/logo/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <style>
+    .service-section { padding: 5rem 0; border-bottom: 1px solid var(--divider); }
+    .service-section:last-of-type { border-bottom: none; }
+    .service-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+    .service-layout--flip { direction: rtl; }
+    .service-layout--flip > * { direction: ltr; }
+    .service-image {
+      aspect-ratio: 4/3;
+      border-radius: 12px;
+      background: var(--bg-card);
+      border: 1px solid var(--divider);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.75rem;
+      color: var(--text-muted);
+      font-size: 0.75rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      position: relative;
+      overflow: hidden;
+    }
+    .service-image::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 60% 60% at 50% 50%, rgba(0,102,204,0.08), transparent);
+    }
+    .service-bullets { list-style: none; margin: 1.5rem 0 2rem; }
+    .service-bullets li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.65rem;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+      margin-bottom: 0.6rem;
+    }
+    .service-bullets li::before {
+      content: '';
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--primary);
+      margin-top: 0.45rem;
+      flex-shrink: 0;
+    }
+    .service-tag {
+      display: inline-block;
+      font-size: 0.65rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 0.3rem 0.8rem;
+      border-radius: 100px;
+      background: rgba(0,170,255,0.08);
+      border: 1px solid rgba(0,170,255,0.2);
+      color: var(--primary);
+      font-weight: 500;
+      margin-bottom: 1rem;
+    }
+    @media (max-width: 768px) {
+      .service-layout { grid-template-columns: 1fr; gap: 2rem; }
+      .service-layout--flip { direction: ltr; }
+    }
+  </style>
+</head>
+<body>
+
+<nav class="nav" role="navigation" aria-label="Main navigation">
+  <div class="container">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo" aria-label="Clutchy's Pressure Washing - Home">
+        <div class="nav__logo-mark">C</div>
+        <div><span class="nav__logo-text">CLUTCHY'S</span><span class="nav__logo-tagline">Pressure Washing · Houston TX</span></div>
+      </a>
+      <div class="nav__links">
+        <a href="index.html">Home</a>
+        <a href="services.html" class="active">Services</a>
+        <a href="gallery.html">Before &amp; After</a>
+        <a href="service-areas.html">Service Areas</a>
+        <a href="about.html">About</a>
+      </div>
+      <a href="contact.html" class="btn btn--cta nav__cta">Get a Free Quote</a>
+      <button class="nav__hamburger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+<div class="nav__mobile">
+  <a href="index.html">Home</a><a href="services.html">Services</a><a href="gallery.html">Before &amp; After</a><a href="service-areas.html">Service Areas</a><a href="about.html">About</a>
+  <a href="contact.html" class="btn btn--cta">Get a Free Quote</a>
+</div>
+
+<main id="main-content">
+
+<div class="page-hero">
+  <div class="container">
+    <span class="section-eyebrow">What We Do</span>
+    <h1 class="page-hero__title">OUR <span class="text-gradient">SERVICES</span></h1>
+    <p class="page-hero__sub">Full-service pressure washing for every exterior surface across Greater Houston.</p>
+    <a href="contact.html" class="btn btn--cta">Get a Free Quote →</a>
+  </div>
+</div>
+
+<section class="section section--dark">
+  <div class="container">
+
+    <!-- RESIDENTIAL -->
+    <div class="service-section" id="residential">
+      <div class="service-layout">
+        <div class="anim-fade-left">
+          <span class="service-tag">Residential</span>
+          <h2 class="section__title">RESIDENTIAL<br>PRESSURE WASHING</h2>
+          <p style="color:var(--text-muted);font-size:0.92rem;line-height:1.8;margin-bottom:1rem;">
+            Your home is your biggest investment. Houston's humidity breeds mold, algae, and grime on every exterior surface.
+            Our residential pressure washing restores your home's curb appeal and protects surfaces from long-term damage.
+          </p>
+          <ul class="service-bullets">
+            <li>House exterior washing (siding, brick, stucco)</li>
+            <li>Driveway &amp; concrete cleaning</li>
+            <li>Sidewalk &amp; walkway restoration</li>
+            <li>Patio &amp; pool deck cleaning</li>
+            <li>Fence washing (wood, vinyl, aluminum)</li>
+            <li>Gutter exterior cleaning</li>
+          </ul>
+          <a href="contact.html" class="btn btn--primary">Get a Free Quote →</a>
+        </div>
+        <div class="service-image anim-fade-right">
+          <span style="font-size:3rem;opacity:0.15">🏡</span>
+          <span>Residential Photo</span>
+          <span style="font-size:0.6rem;opacity:0.4">Replace with real job photo</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- COMMERCIAL -->
+    <div class="service-section" id="commercial">
+      <div class="service-layout service-layout--flip">
+        <div class="anim-fade-right">
+          <span class="service-tag">Commercial</span>
+          <h2 class="section__title">COMMERCIAL<br>PRESSURE WASHING</h2>
+          <p style="color:var(--text-muted);font-size:0.92rem;line-height:1.8;margin-bottom:1rem;">
+            First impressions matter. A dirty storefront, grimy parking lot, or stained building exterior
+            drives customers away before they walk in. We keep your commercial property looking professional, year-round.
+          </p>
+          <ul class="service-bullets">
+            <li>Storefront &amp; building exterior washing</li>
+            <li>Parking lot &amp; garage cleaning</li>
+            <li>Sidewalk &amp; entrance way cleaning</li>
+            <li>Loading dock &amp; dumpster pad cleaning</li>
+            <li>Graffiti removal</li>
+            <li>Fleet vehicle washing</li>
+            <li>Restaurants, offices, warehouses &amp; more</li>
+          </ul>
+          <a href="contact.html" class="btn btn--primary">Get a Commercial Quote →</a>
+        </div>
+        <div class="service-image anim-fade-left">
+          <span style="font-size:3rem;opacity:0.15">🏢</span>
+          <span>Commercial Photo</span>
+          <span style="font-size:0.6rem;opacity:0.4">Replace with real job photo</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ROOF -->
+    <div class="service-section" id="roof">
+      <div class="service-layout">
+        <div class="anim-fade-left">
+          <span class="service-tag">Roof &amp; Soft Wash</span>
+          <h2 class="section__title">ROOF &amp;<br>SOFT WASHING</h2>
+          <p style="color:var(--text-muted);font-size:0.92rem;line-height:1.8;margin-bottom:1rem;">
+            Those black streaks on your roof aren't just ugly — they're a living organism called Gloeocapsa Magma algae.
+            High-pressure washing can void your roof warranty and crack shingles. Our soft-wash process uses
+            low pressure and professional-grade biodegradable solutions to safely eliminate algae at the root.
+          </p>
+          <ul class="service-bullets">
+            <li>Asphalt shingle roof soft washing</li>
+            <li>Tile roof cleaning</li>
+            <li>Black streak &amp; algae removal</li>
+            <li>Mold &amp; mildew treatment</li>
+            <li>Roof warranty-safe low-pressure technique</li>
+            <li>Results last 2–4 years</li>
+          </ul>
+          <a href="contact.html" class="btn btn--primary">Get a Roof Quote →</a>
+        </div>
+        <div class="service-image anim-fade-right">
+          <span style="font-size:3rem;opacity:0.15">🏠</span>
+          <span>Roof Soft Wash Photo</span>
+          <span style="font-size:0.6rem;opacity:0.4">Replace with real job photo</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- DECK & CONCRETE -->
+    <div class="service-section" id="deck">
+      <div class="service-layout service-layout--flip">
+        <div class="anim-fade-right">
+          <span class="service-tag">Deck, Fence &amp; Concrete</span>
+          <h2 class="section__title">DECK, FENCE<br>&amp; CONCRETE</h2>
+          <p style="color:var(--text-muted);font-size:0.92rem;line-height:1.8;margin-bottom:1rem;">
+            Houston's rain and heat ages wood and concrete fast. Our deck and hardscape cleaning
+            restores the natural color and prevents long-term deterioration — making your outdoor spaces
+            inviting again.
+          </p>
+          <ul class="service-bullets">
+            <li>Wood deck washing &amp; brightening</li>
+            <li>Composite deck cleaning</li>
+            <li>Privacy fence &amp; picket fence washing</li>
+            <li>Stamped &amp; brushed concrete cleaning</li>
+            <li>Pool deck washing</li>
+            <li>Paver sealing prep (surface cleaning)</li>
+          </ul>
+          <a href="contact.html" class="btn btn--primary">Get a Quote →</a>
+        </div>
+        <div class="service-image anim-fade-left">
+          <span style="font-size:3rem;opacity:0.15">🪵</span>
+          <span>Deck &amp; Concrete Photo</span>
+          <span style="font-size:0.6rem;opacity:0.4">Replace with real job photo</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section section--cta">
+  <div class="container text-center">
+    <h2 class="section__title anim-fade-up">READY TO<br><span class="text-gradient">GET CLEAN?</span></h2>
+    <p class="section__subtitle" style="margin:1rem auto 2rem" class="anim-fade-up">Get your free quote in 60 seconds. We'll call you within 2 hours.</p>
+    <a href="contact.html" class="btn btn--cta glow-pulse anim-fade-up">Get My Free Quote →</a>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a href="index.html" class="nav__logo" style="margin-bottom:1rem;display:inline-flex">
+          <div class="nav__logo-mark">C</div>
+          <div><span class="nav__logo-text">CLUTCHY'S</span><span class="nav__logo-tagline">Pressure Washing</span></div>
+        </a>
+        <p>Where the only thing under pressure is dirt. Serving Houston and Greater Texas.</p>
+      </div>
+      <div><div class="footer__col-title">Services</div><nav class="footer__links"><a href="services.html#residential">Residential</a><a href="services.html#commercial">Commercial</a><a href="services.html#roof">Roof &amp; Soft Wash</a><a href="services.html#deck">Deck &amp; Concrete</a></nav></div>
+      <div><div class="footer__col-title">Company</div><nav class="footer__links"><a href="about.html">About</a><a href="gallery.html">Gallery</a><a href="service-areas.html">Service Areas</a><a href="contact.html">Contact</a></nav></div>
+      <div><div class="footer__col-title">Contact</div><div class="footer__links"><a href="tel:[YOUR-PHONE-NUMBER]">[YOUR-PHONE-NUMBER]</a><a href="mailto:[YOUR-EMAIL]">[YOUR-EMAIL]</a><span style="font-size:0.82rem;color:var(--text-muted)">Houston, TX · Mon–Sat 7am–7pm</span></div></div>
+    </div>
+    <div class="footer__bottom">
+      <span class="footer__copy">© 2026 Clutchy's Pressure Washing. All rights reserved.</span>
+      <span class="footer__tagline-small">WHERE THE ONLY THING UNDER PRESSURE IS DIRT</span>
+    </div>
+  </div>
+</footer>
+
+<div class="mobile-cta-bar">
+  <a href="tel:[YOUR-PHONE-NUMBER]" class="btn btn--outline">Call Now</a>
+  <a href="contact.html" class="btn btn--cta">Get Free Quote →</a>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+<script src="js/main.js" defer></script>
+<script src="js/animations.js" defer></script>
+</body>
+</html>
